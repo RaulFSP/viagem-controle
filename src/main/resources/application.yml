@@ -1,0 +1,8 @@
+gg:
+    jte:
+        development-mode: true
+spring:
+    application:
+        name: viagem-controle
+    profiles:
+        active: dev
